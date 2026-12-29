@@ -6,7 +6,7 @@
 <title>Grishma Gandhi, marketing systems consultant</title>
 <meta name="description" content="Grishma Gandhi helps founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.">
 <meta name="author" content="Grishma Gandhi">
-<meta name="theme-color" content="#faf9f6">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AE">
 <meta property="og:site_name" content="Grishma Gandhi">
@@ -14,12 +14,17 @@
 <link rel="canonical" href="https://grishmag26.github.io/">
 <meta property="og:title" content="Grishma Gandhi | Marketing that runs like operations.">
 <meta property="og:description" content="I help founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://grishmag26.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grishma Gandhi: Marketing that runs like operations.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://grishmag26.github.io/og.png">
 <meta name="twitter:title" content="Grishma Gandhi | Marketing that runs like operations.">
 <meta name="twitter:description" content="Marketing systems for founder-led brands in the UAE: consistent content, clear KPIs and SOPs your team can follow.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,230 +75,243 @@
 <style>
 :root{
   color-scheme:light;
-  --canvas:#faf9f6; --linen:#f1eee9; --stone:#d3cec6; --white:#ffffff; --hair:#dedbd6;
-  --ink:#111111; --iron:#414141; --graphite:#585858; --smoke:#888888;
-  --accent:#0007cb;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  --max:1200px; --gutter:max(24px,4vw);
+  --red:#ee3a49; --green:#0fa64b; --blue:#007bff;
+  --black:#000000; --white:#ffffff; --graphite:#666666; --hair:#e4e4e4;
+  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --max:1400px; --gutter:max(20px,4vw); --gap:clamp(72px,8vw,100px);
 }
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--canvas);color:var(--ink);font:400 16px/1.5 var(--sans);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:clip}
-::selection{background:var(--ink);color:var(--canvas)}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--white);color:var(--black);font:400 19px/1.48 var(--sans);letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:var(--red);color:var(--white)}
 a{color:inherit}
 p{margin:0 0 1em}
-h1,h2,h3{font-weight:300;margin:0}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--canvas);padding:10px 14px;z-index:99;border-radius:4px}
+h1,h2,h3,h4{margin:0;font-weight:400}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--white);color:var(--black);padding:10px 14px;z-index:99}
 .skip:focus{left:16px}
 .wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--gutter)}
-.label{font:400 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
-.prose{font:300 19px/1.5 var(--serif);letter-spacing:0;color:var(--iron)}
-.serif-i{font-family:var(--serif);font-style:italic}
+section{padding-block:var(--gap)}
+.dark{background:var(--black);color:var(--white)}
+.kicker{font:400 20px/1.45 var(--sans);letter-spacing:.01em;color:var(--red);margin:0 0 24px}
+.display{font-weight:300;font-size:clamp(44px,6vw,90px);line-height:.95;letter-spacing:-.053em}
+.chrome{background:linear-gradient(178deg,#ffffff 0%,#e9e9e9 22%,#9a9a9a 44%,#555555 52%,#c4c4c4 60%,#ffffff 74%,#9d9d9d 92%,#e6e6e6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.display.chrome{padding-bottom:.1em}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.chrome{color:#e9e9e9}}
+.lede{font-size:clamp(19px,1.5vw,22px);line-height:1.45;max-width:46ch}
+.muted{color:var(--graphite)}
+.dark .muted{color:#a8a8a8}
 
-/* buttons: square-ish, flat */
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:13px 18px;border-radius:4px;font:400 15px/1.2 var(--sans);text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s}
-.btn.fill{background:#000;color:#fff;border-color:#000}
-.btn.fill:hover{background:var(--iron);border-color:var(--iron)}
-.btn.line{background:transparent;color:var(--ink)}
-.btn.line:hover{background:var(--ink);color:var(--canvas)}
-.btn .arr{font-family:var(--mono);font-size:13px}
-.link{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:1px}
-.link:hover{color:var(--accent);border-color:var(--accent)}
+/* actions: outlined, ghost, typographic arrows. Never filled. */
+.act{display:inline-flex;align-items:center;gap:18px;min-height:48px;padding:10px 20px;border:1px solid currentColor;background:transparent;color:inherit;font:500 15px/1.2 var(--sans);letter-spacing:0;text-decoration:none;cursor:pointer;transition:color .2s,border-color .2s}
+.act:hover{color:var(--red)}
+.act.blue{color:var(--blue)}
+.act.blue:hover{color:var(--black)}
+.dark .act.blue{color:#5aa8ff}
+.dark .act.blue:hover{color:var(--white)}
+.larr{display:inline-block;width:34px;height:14px;flex:none}
+.larr path{fill:none;stroke:currentColor;stroke-width:2}
+.textlink{text-decoration:none;border-bottom:1px solid var(--blue);padding-bottom:1px}
+.textlink:hover{color:var(--blue)}
+.arrowlink{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font:500 15px/1.2 var(--sans);letter-spacing:0}
+.arrowlink .larr{width:44px;height:18px;transition:transform .2s}
+.arrowlink:hover .larr{transform:translateX(6px)}
 
 /* nav */
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--canvas) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
-nav{display:flex;align-items:center;gap:28px;min-height:60px}
-.brand{font:500 15px/1 var(--sans);text-decoration:none;letter-spacing:-.01em;margin-right:auto}
-.brand span{color:var(--smoke);font-weight:400}
-nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
-nav ul a{font-size:14px;text-decoration:none;color:var(--graphite)}
-nav ul a:hover{color:var(--ink)}
-nav .btn{min-height:38px;padding:9px 14px;font-size:14px}
-.menu{display:none;background:none;border:1px solid var(--hair);border-radius:4px;min-height:38px;padding:0 12px;font:400 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
-@media(max-width:960px){
-  nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--canvas);border-bottom:1px solid var(--hair);padding:8px var(--gutter) 16px}
+header{position:sticky;top:0;z-index:50;background:var(--black);color:var(--white)}
+nav{display:flex;align-items:center;gap:24px;min-height:60px}
+.brand{color:var(--red);text-decoration:none;font:400 18px/1 var(--sans);letter-spacing:-.01em;margin-right:auto}
+nav ul{display:flex;align-items:center;list-style:none;margin:0;padding:0;font:400 14px/1 -apple-system,var(--sans);letter-spacing:0}
+nav li+li::before{content:"→";color:#777;margin:0 12px}
+nav ul a{text-decoration:none;color:var(--white)}
+nav ul a:hover{color:var(--red)}
+.navcta{font:400 14px/1 var(--sans);letter-spacing:0;text-decoration:none;color:var(--white);border:1px solid #fff;padding:10px 14px}
+.navcta:hover{color:var(--red);border-color:var(--red)}
+.menu{display:none;background:none;border:1px solid #fff;color:#fff;font:400 14px var(--sans);min-height:40px;padding:0 14px;cursor:pointer}
+@media(max-width:980px){
+  nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:var(--black);padding:8px var(--gutter) 20px}
   nav ul.open{display:flex}
-  nav ul a{display:block;padding:12px 0;font-size:16px;border-top:1px solid var(--hair)}
+  nav li+li::before{display:none}
+  nav ul a{display:block;padding:14px 0;font-size:18px;border-top:1px solid #222}
   .menu{display:inline-block}
 }
-@media(max-width:520px){nav .btn{display:none}.brand span{display:none}}
-
-/* sections */
-section{padding-block:clamp(72px,9vw,112px)}
-.band-linen{background:var(--linen)}
-.band-stone{background:var(--stone)}
-.band-ink{background:#111;color:#f1eee9}
-.band-ink .label{color:#a0a0a0}
-.band-ink .prose{color:#d3cec6}
-.head{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;margin-bottom:clamp(40px,5vw,64px)}
-.head h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.03em;max-width:18ch}
-.head .prose{margin-top:20px;max-width:56ch}
-@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(max-width:560px){.navcta{display:none}}
 
 /* hero */
-.hero{padding-top:clamp(56px,8vw,104px);padding-bottom:0}
-.hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,72px);align-items:end}
-.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.95;letter-spacing:-.035em}
-.hero h1 i{font:italic 300 1em/1 var(--serif);letter-spacing:-.02em}
-.hero .prose{margin-bottom:28px}
-.hero .btns{display:flex;flex-wrap:wrap;gap:10px}
-.index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:clamp(56px,7vw,96px)}
-.index div{padding:18px 18px 22px 0;border-right:1px solid var(--hair)}
-.index div+div{padding-left:18px}
-.index div:last-child{border-right:0}
-.index b{display:block;font:300 clamp(30px,3.4vw,44px)/1 var(--sans);letter-spacing:-.03em;margin-bottom:8px}
-@media(max-width:820px){.hero-grid{grid-template-columns:minmax(0,1fr)}.index{grid-template-columns:repeat(2,minmax(0,1fr))}.index div:nth-child(2){border-right:0}.index div:nth-child(3){padding-left:0}.index div:nth-child(n+3){border-top:1px solid var(--hair)}}
+.hero{min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:space-between;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(32px,4vw,48px)}
+.hero h1{font-weight:300;font-size:clamp(56px,11.2vw,172px);line-height:.88;letter-spacing:-.06em;margin:0 0 clamp(36px,4vw,56px);padding-bottom:.06em}
+.hero-foot{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:end}
+.hero-foot .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.facts b{display:block;font:300 clamp(34px,3.4vw,52px)/1 var(--sans);letter-spacing:-.05em;margin-bottom:8px}
+.facts span{font-size:13px;line-height:1.5;letter-spacing:.02em;color:#a8a8a8}
+@media(max-width:900px){.hero-foot{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}}
 
-/* problem list */
-.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.rows li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--hair);align-items:baseline}
-.rows .n{font:400 12px var(--mono);color:var(--smoke)}
-.rows strong{font:400 22px/1.25 var(--sans);letter-spacing:-.02em}
-.rows span{font:300 18px/1.45 var(--serif);color:var(--iron);letter-spacing:0}
-.pull{margin:56px 0 0 auto;max-width:28ch;font:italic 300 clamp(26px,3vw,38px)/1.2 var(--serif);letter-spacing:-.01em}
-@media(max-width:820px){.rows li{grid-template-columns:40px minmax(0,1fr);gap:6px 16px}.rows li>span:last-child{grid-column:2}.pull{margin-left:0}}
+/* rotating badge */
+.badge{position:fixed;right:clamp(14px,2.4vw,32px);bottom:clamp(14px,2.4vw,32px);z-index:40;width:96px;height:96px;display:block;text-decoration:none}
+.badge svg{width:100%;height:100%;display:block}
+.badge .ring{transform-origin:50% 50%;animation:spin 18s linear infinite}
+.badge:hover .ring{animation-duration:6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:560px){.badge{width:76px;height:76px}}
+
+/* two-column showcase */
+.show{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,96px);align-items:start}
+.show .lede{margin-top:28px}
+@media(max-width:900px){.show{grid-template-columns:minmax(0,1fr)}}
+
+/* photos: rectangular, no radius, border or shadow */
+.ph{margin:0;overflow:hidden;background:#f2f2f2}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.ph-43{aspect-ratio:4/3}.ph-45{aspect-ratio:4/5}.ph-wide{aspect-ratio:21/9}
+.show .ph{margin-top:44px}
+@media(max-width:700px){.ph-wide{aspect-ratio:3/2}}
+
+/* problem */
+.pains{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 40px;counter-reset:p}
+.pains li{counter-increment:p}
+.pains li::before{content:counter(p,decimal-leading-zero);display:block;font-size:13px;letter-spacing:.02em;color:var(--graphite);margin-bottom:10px}
+.pains h3{font:400 27px/1.16 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.pains p{color:var(--graphite);margin:0}
+.verdict{margin-top:clamp(72px,8vw,110px);font-weight:300;font-size:clamp(34px,4.6vw,66px);line-height:1;letter-spacing:-.045em;max-width:20ch}
+.verdict em{font-style:normal;color:var(--red)}
+@media(max-width:640px){.pains{grid-template-columns:minmax(0,1fr)}}
 
 /* approach */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid #444}
-.steps li{padding:24px 24px 8px 0;border-right:1px solid #333}
-.steps li+li{padding-left:24px}
-.steps li:last-child{border-right:0}
-.steps .num{font:300 64px/1 var(--sans);letter-spacing:-.04em;color:#585858;margin-bottom:28px}
-.steps h3{font-size:28px;letter-spacing:-.02em;margin-bottom:10px;color:#fff}
-.steps p{font:300 17px/1.45 var(--serif);color:#c9c4bc;letter-spacing:0}
-.steps p.label{font:400 12px/1.4 var(--mono);letter-spacing:.1em;color:#a0a0a0;margin-top:18px}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:nth-child(2){border-right:0}.steps li:nth-child(3){padding-left:0}.steps li:nth-child(n+3){border-top:1px solid #333}}
-@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding-left:0;border-right:0}.steps li+li{border-top:1px solid #333}}
+.steps{list-style:none;margin:clamp(56px,6vw,90px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px}
+.steps .n{font-weight:300;font-size:clamp(72px,8vw,120px);line-height:.85;letter-spacing:-.06em;margin-bottom:28px}
+.steps h3{font:400 30px/1.11 var(--sans);letter-spacing:-.01em;margin-bottom:12px}
+.steps p{color:#bdbdbd;font-size:18px}
+.steps .out{font-size:13px;letter-spacing:.02em;color:var(--red);margin:0}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 
-/* pricing rows */
-.offer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:var(--white);border:1px solid var(--hair);border-radius:4px;padding:28px 32px;margin-bottom:64px}
-.offer h3{font-size:26px;letter-spacing:-.02em;margin:8px 0 6px}
-.offer p{margin:0;font:300 17px/1.45 var(--serif);color:var(--iron);letter-spacing:0}
-.offer p.label{font:400 12px/1.4 var(--mono);letter-spacing:.1em;color:var(--graphite)}
-@media(max-width:700px){.offer{grid-template-columns:minmax(0,1fr)}}
-.group{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;margin-bottom:56px}
-.group-meta h3{font-size:24px;letter-spacing:-.02em;margin:10px 0 8px}
-.group-meta p{font-size:14px;color:var(--graphite);max-width:26ch}
-.price-list{border-top:1px solid var(--ink)}
-.item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--hair)}
-.item.feat{background:var(--white);padding-inline:20px}
-.item h4{font:400 21px/1.25 var(--sans);letter-spacing:-.02em;margin:0 0 6px}
-.item .meta{font:400 12px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--smoke);margin:0}
-.item ul{margin:0;padding:0;list-style:none;font:300 16px/1.5 var(--serif);color:var(--iron);letter-spacing:0}
-.item li{padding-left:16px;position:relative;margin-bottom:4px}
-.item li::before{content:"–";position:absolute;left:0;color:var(--smoke)}
-.item .cost{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
-.item .amt{font:300 30px/1 var(--sans);letter-spacing:-.03em;white-space:nowrap}
-.item .amt small{font:400 12px var(--mono);letter-spacing:.04em;color:var(--smoke);margin-left:4px}
-.tag{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--ink);border-radius:4px;margin-bottom:10px}
-.terms{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;font-size:14px;color:var(--graphite)}
-.terms p{margin:0 0 6px}
-@media(max-width:900px){.group,.terms{grid-template-columns:minmax(0,1fr);gap:12px}.item{grid-template-columns:minmax(0,1fr) auto;gap:14px 24px}.item ul{grid-column:1/-1;grid-row:2}.item .cost{grid-row:1;grid-column:2}}
-@media(max-width:520px){.item{grid-template-columns:minmax(0,1fr)}.item .cost{grid-column:1;grid-row:auto;align-items:flex-start;text-align:left}}
+/* services */
+.free{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end;border:1px solid var(--black);padding:28px;margin:clamp(56px,6vw,90px) 0 clamp(72px,8vw,110px)}
+.free h3{font:400 35px/1.11 var(--sans);letter-spacing:-.02em;margin:6px 0 10px}
+.free p{margin:0;color:var(--graphite)}
+.cap{font-size:13px;line-height:1.7;letter-spacing:.02em;color:var(--graphite);margin:0}
+@media(max-width:700px){.free{grid-template-columns:minmax(0,1fr)}}
+.tier{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,64px);margin-bottom:clamp(72px,8vw,110px)}
+.tier h3{font:400 35px/1.11 var(--sans);letter-spacing:-.02em;margin-bottom:10px}
+.tier-meta p{color:var(--graphite);font-size:17px;max-width:24ch}
+.offer{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) minmax(0,3fr);gap:28px;padding:28px 0 34px;border-top:1px solid var(--black)}
+.offer:last-child{border-bottom:1px solid var(--black)}
+.offer h4{font:400 30px/1.11 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.offer .flag{display:inline-block;font-size:13px;letter-spacing:.02em;color:var(--red);margin-bottom:12px}
+.offer ul{list-style:none;margin:0;padding:0;font-size:17px;line-height:1.5}
+.offer li{margin-bottom:6px;padding-left:22px;position:relative}
+.offer li::before{content:"→";position:absolute;left:0;color:var(--graphite)}
+.offer .price{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:18px}
+.offer .amt{font-weight:300;font-size:clamp(40px,4vw,56px);line-height:.9;letter-spacing:-.05em;white-space:nowrap}
+.offer .unit{display:block;font-size:13px;letter-spacing:.02em;color:var(--graphite);margin-top:8px}
+.terms{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,64px);font-size:15px;color:var(--graphite)}
+.terms p{margin:0 0 4px}
+@media(max-width:980px){.tier,.terms{grid-template-columns:minmax(0,1fr);gap:20px}.offer{grid-template-columns:minmax(0,1fr) auto}.offer ul{grid-column:1/-1;grid-row:2}.offer .price{grid-column:2;grid-row:1}}
+@media(max-width:560px){.offer{grid-template-columns:minmax(0,1fr)}.offer .price{grid-column:1;grid-row:auto;align-items:flex-start;text-align:left}}
 
 /* products */
-.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair);border-radius:4px;overflow:hidden}
-.prod{background:var(--canvas);padding:28px;display:flex;flex-direction:column;min-height:300px}
-.prod h3{font-size:24px;letter-spacing:-.02em;margin:14px 0 10px;line-height:1.15}
-.prod p{font:300 17px/1.45 var(--serif);color:var(--iron);letter-spacing:0}
-.prod p.label{font:400 12px/1.4 var(--mono);letter-spacing:.1em;color:var(--graphite);margin:0}
-.prod .amt{margin-top:auto;font:300 30px/1 var(--sans);letter-spacing:-.03em}
-.prod .amt small{display:block;font:400 12px/1.5 var(--mono);color:var(--smoke);letter-spacing:.04em;margin-top:8px}
-.after{margin-top:24px;font-size:15px;color:var(--graphite)}
-@media(max-width:900px){.prods{grid-template-columns:minmax(0,1fr)}.prod{min-height:0}.prod .amt{margin-top:16px}}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:44px}
+.banner{margin-top:clamp(56px,6vw,90px)}
+.prod{border-top:1px solid var(--black);padding-top:25px;display:flex;flex-direction:column}
+.prod h3{font:400 27px/1.16 var(--sans);letter-spacing:-.01em;margin:10px 0 12px}
+.prod p{color:var(--graphite);font-size:17px}
+.prod .amt{margin-top:auto;font-weight:300;font-size:44px;line-height:1;letter-spacing:-.05em}
+.prod .unit{display:block;font-size:13px;letter-spacing:.02em;color:var(--graphite);margin-top:8px}
+.after{margin-top:44px;font-size:17px;color:var(--graphite)}
+@media(max-width:900px){.prods{grid-template-columns:minmax(0,1fr)}.prod .amt{margin-top:12px}}
 
 /* founding */
-.found{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:end}
-.found h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 20px}
-.found .prose{color:var(--ink)}
-.found ul{list-style:none;padding:0;margin:0 0 32px;border-top:1px solid var(--ink)}
-.found li{padding:14px 0;border-bottom:1px solid rgba(17,17,17,.2);font-size:16px}
-.found li b{font-weight:500}
-.count{border-left:1px solid var(--ink);padding-left:clamp(24px,3vw,40px)}
-.count .big{font:300 clamp(120px,16vw,200px)/.8 var(--sans);letter-spacing:-.06em}
-.count p{margin:24px 0 0;font:300 19px/1.4 var(--serif);letter-spacing:0;max-width:22ch}
-@media(max-width:820px){.found{grid-template-columns:minmax(0,1fr)}.count{border-left:0;border-top:1px solid var(--ink);padding:24px 0 0}}
+.found{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,96px);align-items:end}
+.found ul{list-style:none;margin:32px 0 40px;padding:0;font-size:19px}
+.found li{padding:14px 0;border-top:1px solid #333}
+.found li:last-child{border-bottom:1px solid #333}
+.found b{font-weight:500}
+.five{font-weight:300;font-size:clamp(180px,26vw,380px);line-height:.75;letter-spacing:-.08em;text-align:right}
+.five-cap{text-align:right;color:#a8a8a8;font-size:17px;margin-top:20px}
+@media(max-width:900px){.found{grid-template-columns:minmax(0,1fr)}.five,.five-cap{text-align:left}}
 
 /* about */
-.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,5vw,72px);align-items:start}
-.photo{aspect-ratio:4/5;background:var(--stone);border-radius:4px;display:flex;align-items:flex-end;padding:20px;position:relative;overflow:hidden}
-.photo .initials{position:absolute;inset:0;display:grid;place-items:center;font:italic 300 clamp(96px,12vw,150px)/1 var(--serif);color:var(--canvas);letter-spacing:-.04em}
-.photo .label{position:relative;color:var(--iron)}
-.facts{margin-top:24px;border-top:1px solid var(--ink)}
-.facts div{padding:12px 0;border-bottom:1px solid var(--hair);font-size:15px}
-.facts .label{display:block;margin-bottom:4px}
-.about h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 24px;max-width:16ch}
-.story{list-style:none;padding:0;margin:40px 0 0;border-top:1px solid var(--ink)}
-.story li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--hair)}
-.story h3{font:400 21px/1.25 var(--sans);letter-spacing:-.02em;margin-bottom:8px}
-.story p{font:300 17px/1.5 var(--serif);color:var(--iron);letter-spacing:0;margin:0 0 10px}
-.story p.label{font:400 12px/1.4 var(--mono);letter-spacing:.1em;color:var(--graphite)}
-.story .brands{font:400 12px/1.7 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--graphite);margin:0}
-@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.photo{max-width:320px}.story li{grid-template-columns:minmax(0,1fr);gap:8px}}
+.portrait{aspect-ratio:4/5;background:var(--black);color:var(--white);display:flex;flex-direction:column;justify-content:space-between;padding:25px}
+.portrait .gg{font-weight:300;font-size:clamp(110px,14vw,200px);line-height:.8;letter-spacing:-.08em}
+.portrait .cap{color:#a8a8a8}
+.about-facts{margin-top:28px}
+.about-facts div{padding:12px 0;border-top:1px solid var(--hair);font-size:16px}
+.about-facts .cap{display:block}
+.story{list-style:none;margin:44px 0 0;padding:0}
+.story li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:28px;padding:28px 0;border-top:1px solid var(--black)}
+.story .k{font-size:15px;color:var(--red);letter-spacing:.01em}
+.story h3{font:400 27px/1.16 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.story p{font-size:17px;color:#333;margin:0 0 10px}
+.story .brands{font-size:13px;line-height:1.7;letter-spacing:.02em;color:var(--graphite);margin:0}
+@media(max-width:640px){.story li{grid-template-columns:minmax(0,1fr);gap:8px}}
 
 /* who */
-.who{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
-.who div{padding:20px 20px 8px 0;border-right:1px solid var(--hair)}
-.who div+div{padding-left:20px}
-.who div:last-child{border-right:0}
-.who h3{font:400 20px/1.2 var(--sans);letter-spacing:-.02em;margin-bottom:10px}
-.who p{font:300 16px/1.45 var(--serif);color:var(--iron);letter-spacing:0}
-.fit{margin-top:28px;font-size:15px;color:var(--graphite)}
-@media(max-width:1000px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}.who div,.who div+div{padding:20px 20px 8px 0;border-right:0;border-bottom:1px solid var(--hair)}.who div:nth-child(even){padding-left:20px;border-left:1px solid var(--hair)}}
-@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr)}.who div:nth-child(even){padding-left:0;border-left:0}}
+.who{list-style:none;margin:clamp(56px,6vw,90px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px}
+.who li{padding-top:0}
+.who .ph{margin-bottom:20px}
+.who h3{font:400 25px/1.16 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.who p{font-size:16px;color:var(--graphite);margin:0}
+@media(max-width:1100px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.who{grid-template-columns:minmax(0,1fr)}}
 
 /* faq */
-.faq{border-top:1px solid var(--ink)}
-details{border-bottom:1px solid var(--hair)}
-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:baseline;padding:22px 0;font:400 20px/1.3 var(--sans);letter-spacing:-.02em}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:400 18px var(--mono);color:var(--graphite)}
-details[open] summary::after{content:"–"}
-summary:hover{color:var(--iron)}
-details p{font:300 18px/1.5 var(--serif);color:var(--iron);letter-spacing:0;max-width:62ch;margin:0 0 24px}
+.faq details{border-top:1px solid var(--black)}
+.faq details:last-child{border-bottom:1px solid var(--black)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;padding:24px 0;font:400 clamp(22px,2vw,27px)/1.2 var(--sans);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:300;font-size:34px;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--red)}
+.faq summary:hover{color:var(--red)}
+.faq details p{color:#333;max-width:64ch;margin:0 0 28px}
 
 /* contact */
-.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:start}
-.contact h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.03em;margin:14px 0 20px}
-.ways{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--ink)}
-.ways a{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--hair);text-decoration:none}
-.ways a:hover{color:var(--accent)}
-.ways .arr{font-family:var(--mono);font-size:13px}
-.formbox{background:var(--white);border:1px solid var(--hair);border-radius:4px;padding:8px}
-.formbox{padding:clamp(22px,3vw,32px);display:grid;gap:18px}
-.formbox .label{margin:0}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-.formbox label{display:grid;gap:6px;font-size:14px;color:var(--iron)}
-.formbox input,.formbox select,.formbox textarea{font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--canvas);border:1px solid var(--hair);border-radius:4px;padding:12px 14px;min-height:46px;width:100%}
-.formbox textarea{min-height:140px;resize:vertical}
-.formbox input:focus,.formbox select:focus,.formbox textarea:focus{outline:none;border-color:var(--ink)}
-.formfoot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
-.reveal{background:none;border:0;border-bottom:1px solid var(--ink);font:400 14px var(--sans);color:var(--ink);cursor:pointer;padding:0 0 1px}
-#status{font-size:14px;color:var(--iron);margin:0}
+.contact h2{font-weight:300;font-size:clamp(52px,9vw,140px);line-height:.88;letter-spacing:-.06em;margin-bottom:clamp(48px,6vw,80px);padding-bottom:.06em}
+.contact-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,96px);align-items:start}
+.ways{list-style:none;margin:36px 0 0;padding:0}
+.ways a{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-top:1px solid #333;text-decoration:none}
+.ways li:last-child a{border-bottom:1px solid #333}
+.ways a:hover{color:var(--red)}
+.ways .cap{color:#a8a8a8}
+form{display:grid;gap:22px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+form label{display:grid;gap:8px;font-size:13px;letter-spacing:.02em;color:#a8a8a8}
+form input,form select,form textarea{font:400 18px/1.4 var(--sans);letter-spacing:.01em;color:var(--white);background:transparent;border:0;border-bottom:1px solid #666;padding:10px 0 12px;width:100%;min-height:48px}
+form select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center;padding-right:28px;cursor:pointer}
+form select option{color:#000}
+form textarea{min-height:120px;resize:vertical}
+form input:focus,form select:focus,form textarea:focus{outline:none;border-bottom-color:var(--white)}
+.formfoot{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:6px}
+.reveal{background:none;border:0;border-bottom:1px solid #5aa8ff;color:var(--white);font:400 15px var(--sans);letter-spacing:0;padding:0 0 1px;cursor:pointer}
+.reveal:hover{color:#5aa8ff}
+#status{font-size:15px;color:#d0d0d0;margin:0}
 #status:empty{display:none}
-#status a{color:var(--accent)}
-@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}.formfoot .btn{width:100%;justify-content:center}}
-.formnote{font-size:14px;color:var(--graphite);margin:12px 0 0}
+#status a{color:#5aa8ff}
+.formnote{font-size:13px;letter-spacing:.02em;color:#8a8a8a;margin:0}
+@media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
 
-footer{border-top:1px solid var(--hair);padding-block:28px;font-size:14px;color:var(--graphite)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
-footer a{text-decoration:none}
-footer a:hover{color:var(--ink)}
+footer{background:var(--black);color:#8a8a8a;font-size:13px;letter-spacing:.02em;padding:28px 0 clamp(120px,12vw,140px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;border-top:1px solid #333;padding-top:24px}
+footer a{text-decoration:none;color:#d0d0d0}
+footer a:hover{color:var(--red)}
+.credits{flex-basis:100%;color:#666}
 
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-@media print{header,.formbox{display:none}.band-ink{background:none;color:#111}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge .ring{animation:none}.act,.arrowlink .larr,.faq summary::after{transition:none}}
+@media print{header,.badge,form{display:none}.dark{background:none;color:#000}.chrome{color:#000;background:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="larr" viewBox="0 0 44 18"><path d="M1 1v9h40M34 3l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="brand" href="#top">Grishma Gandhi <span>— Marketing systems</span></a>
+      <a class="brand" href="#top">Grishma Gandhi</a>
       <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navList">Menu</button>
       <ul id="navList">
         <li><a href="#approach">Approach</a></li>
@@ -302,32 +320,44 @@ footer a:hover{color:var(--ink)}
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a class="btn fill" href="#contact">Book a free call</a>
+      <a class="navcta" href="#contact">Book a free call</a>
     </nav>
   </div>
 </header>
 
+<a class="badge" href="#contact" aria-label="Book a free Marketing Clarity Call">
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="49" fill="#ffffff"/>
+    <g class="ring">
+      <path id="ringPath" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0" fill="none"/>
+      <text font-family="Inter,sans-serif" font-size="8.6" font-weight="500" textLength="228" lengthAdjust="spacing" fill="#000"><textPath href="#ringPath">FREE CLARITY CALL · GRISHMA GANDHI · </textPath></text>
+    </g>
+    <circle cx="50" cy="50" r="19" fill="#0fa64b"/>
+    <text x="50" y="57.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" font-weight="500" letter-spacing="-1" fill="#ffffff">G</text>
+  </svg>
+</a>
+
 <main id="main">
 
-<!-- HERO -->
-<section class="hero" id="top" aria-labelledby="h-hero">
+<!-- HERO: dramatic entrance -->
+<section class="dark hero" id="top" aria-labelledby="h-hero">
   <div class="wrap">
-    <p class="label" style="margin-bottom:28px">Marketing systems consultant · Dubai, UAE</p>
-    <div class="hero-grid">
-      <h1 id="h-hero">Marketing that runs like <i>operations.</i></h1>
-      <div>
-        <p class="prose">I help founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.</p>
-        <div class="btns">
-          <a class="btn fill" href="#contact">Book a free Clarity Call <span class="arr">→</span></a>
-          <a class="btn line" href="#audit">See the Audit</a>
-        </div>
+    <p class="kicker">Marketing systems consultant → Dubai, UAE</p>
+    <h1 id="h-hero" class="chrome">Marketing that runs like operations.</h1>
+  </div>
+  <div class="wrap hero-foot">
+    <div>
+      <p class="lede">I help founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.</p>
+      <div class="acts">
+        <a class="act" href="#contact">Book a free Marketing Clarity Call <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a>
+        <a class="act blue" href="#audit">Get the Marketing Systems Audit</a>
       </div>
     </div>
-    <div class="index" aria-label="At a glance">
-      <div><b>10+</b><span class="label">Years in marketing &amp; ops</span></div>
-      <div><b>250+</b><span class="label">Client accounts served</span></div>
-      <div><b>95%+</b><span class="label">SLA compliance</span></div>
-      <div><b>5</b><span class="label">Languages spoken</span></div>
+    <div class="facts" aria-label="At a glance">
+      <div><b>10+</b><span>years in marketing and operations</span></div>
+      <div><b>250+</b><span>client accounts served</span></div>
+      <div><b>95%+</b><span>SLA compliance</span></div>
+      <div><b>5</b><span>languages spoken</span></div>
     </div>
   </div>
 </section>
@@ -335,116 +365,120 @@ footer a:hover{color:var(--ink)}
 <!-- PROBLEM -->
 <section id="problem" aria-labelledby="h-problem">
   <div class="wrap">
-    <div class="head">
-      <p class="label">01 — The problem</p>
+    <div class="show">
       <div>
-        <h2 id="h-problem">Your marketing isn't broken. It just has no system.</h2>
-        <p class="prose">Most founder-led brands I meet have talent, budget and good intentions. What they don't have is a way of working that holds up when things get busy.</p>
+        <p class="kicker">The problem</p>
+        <h2 id="h-problem" class="display">Your marketing isn't broken. It just has no system.</h2>
+        <p class="lede muted">Most founder-led brands I meet have talent, budget and good intentions. What they don't have is a way of working that holds up when things get busy.</p>
+        <figure class="ph ph-43"><img src="images/problem.jpg" width="1400" height="933" loading="lazy" alt="Colourful sticky notes scattered across a white board"></figure>
       </div>
+      <ul class="pains">
+        <li><h3>Posting is inconsistent</h3><p>Three posts one week, nothing for a month. The feed shows it.</p></li>
+        <li><h3>No idea what's working</h3><p>Likes come in, but nobody can say which content drives enquiries or sales.</p></li>
+        <li><h3>Agency and freelancer chaos</h3><p>Briefs live in WhatsApp, deadlines slip, and you chase everyone.</p></li>
+        <li><h3>Marketing at midnight</h3><p>The founder ends up writing captions after a full day of running the business.</p></li>
+        <li><h3>No reporting</h3><p>No monthly numbers, no dashboard, no clear view of where the money goes.</p></li>
+        <li><h3>Not using AI yet</h3><p>You know it could save hours. Nobody has set it up properly for your brand.</p></li>
+      </ul>
     </div>
-    <ol class="rows">
-      <li><span class="n">i.</span><strong>Posting is inconsistent</strong><span>Three posts one week, nothing for a month. The feed shows it.</span></li>
-      <li><span class="n">ii.</span><strong>No idea what's working</strong><span>Likes come in, but nobody can say which content drives enquiries or sales.</span></li>
-      <li><span class="n">iii.</span><strong>Agency and freelancer chaos</strong><span>Briefs live in WhatsApp, deadlines slip, and you chase everyone.</span></li>
-      <li><span class="n">iv.</span><strong>Marketing at midnight</strong><span>The founder ends up writing captions after a full day of running the business.</span></li>
-      <li><span class="n">v.</span><strong>No reporting</strong><span>No monthly numbers, no dashboard, no clear view of where the money goes.</span></li>
-      <li><span class="n">vi.</span><strong>Not using AI yet</strong><span>You know it could save hours. Nobody has set it up properly for your brand.</span></li>
-    </ol>
-    <p class="pull">The fix isn't more posts. It's a system: clear steps, clear owners, clear numbers.</p>
+    <p class="verdict">The fix isn't more posts. It's <em>a system</em>: clear steps, clear owners, clear numbers.</p>
   </div>
 </section>
 
 <!-- APPROACH -->
-<section class="band-ink" id="approach" aria-labelledby="h-approach">
+<section class="dark" id="approach" aria-labelledby="h-approach">
   <div class="wrap">
-    <div class="head">
-      <p class="label">02 — Approach</p>
+    <div class="show">
       <div>
-        <h2 id="h-approach">Four steps, run like an operation.</h2>
-        <p class="prose">Every engagement follows the same method, whether it's a one-week audit or a monthly retainer.</p>
+        <p class="kicker">Approach</p>
+        <h2 id="h-approach" class="display chrome">Four steps, run like an operation.</h2>
       </div>
+      <p class="lede muted" style="align-self:end">Every engagement follows the same method, whether it's a one-week audit or a monthly retainer.</p>
     </div>
     <ol class="steps">
-      <li><div class="num">01</div><h3>Audit</h3><p>I review your channels, content, reporting and workflows, and find the gaps that cost you the most.</p><p class="label">Output: 90-day action plan</p></li>
-      <li><div class="num">02</div><h3>Systemise</h3><p>We set up the calendar, approval flow, SOPs and owners, so marketing runs without the founder chasing it.</p><p class="label">Output: SOPs your team follows</p></li>
-      <li><div class="num">03</div><h3>Create</h3><p>Consistent content in your brand voice, made faster with AI-assisted workflows and a human edit on every post.</p><p class="label">Output: content on schedule</p></li>
-      <li><div class="num">04</div><h3>Measure</h3><p>A simple dashboard and monthly report tie social activity to the KPIs that matter to your business.</p><p class="label">Output: decisions from numbers</p></li>
+      <li><div class="n chrome">01</div><h3>Audit</h3><p>I review your channels, content, reporting and workflows, and find the gaps that cost you the most.</p><p class="out">Output → a 90-day action plan</p></li>
+      <li><div class="n chrome">02</div><h3>Systemise</h3><p>We set up the calendar, approval flow, SOPs and owners, so marketing runs without the founder chasing it.</p><p class="out">Output → SOPs your team can follow</p></li>
+      <li><div class="n chrome">03</div><h3>Create</h3><p>Consistent content in your brand voice, made faster with AI-assisted workflows and a human edit on every post.</p><p class="out">Output → content that ships on schedule</p></li>
+      <li><div class="n chrome">04</div><h3>Measure</h3><p>A simple dashboard and monthly report tie social activity to the KPIs that matter to your business.</p><p class="out">Output → decisions based on numbers</p></li>
     </ol>
   </div>
 </section>
 
 <!-- SERVICES -->
-<section class="band-linen" id="services" aria-labelledby="h-services">
+<section id="services" aria-labelledby="h-services">
   <div class="wrap">
-    <div class="head">
-      <p class="label">03 — Services &amp; pricing</p>
+    <div class="show">
       <div>
-        <h2 id="h-services">Clear scopes. Fixed prices.</h2>
-        <p class="prose">Start with a project, or go straight to a monthly retainer. All prices in AED, exclusive of VAT.</p>
+        <p class="kicker">Services and pricing</p>
+        <h2 id="h-services" class="display">Clear scopes. Fixed prices.</h2>
+      </div>
+      <div>
+        <p class="lede muted">Start with a project, or go straight to a monthly retainer. All prices in AED, exclusive of VAT.</p>
+        <figure class="ph ph-wide" style="margin-top:28px"><img src="images/system.jpg" width="1100" height="1650" loading="lazy" alt="A tidy flat lay of a notebook, pencil and binder clips on a white desk" style="object-position:50% 70%"></figure>
       </div>
     </div>
 
-    <div class="offer">
+    <div class="free">
       <div>
-        <p class="label">Free · 30 minutes</p>
+        <p class="cap">Free → 30 minutes</p>
         <h3>Marketing Clarity Call</h3>
-        <p>We diagnose your top three marketing gaps. Honest advice, no heavy sales pitch.</p>
+        <p>We diagnose your top 3 marketing gaps. Honest advice, no heavy sales pitch.</p>
       </div>
-      <a class="btn fill" href="#contact">Book the call <span class="arr">→</span></a>
+      <a class="act" href="#contact">Book the call <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a>
     </div>
 
-    <div class="group">
-      <div class="group-meta">
-        <p class="label">A</p>
+    <div class="tier">
+      <div class="tier-meta">
+        <p class="kicker" style="margin-bottom:10px">A</p>
         <h3>Projects</h3>
         <p>One-off, fixed-scope work. 50% upfront, 50% on delivery.</p>
       </div>
-      <div class="price-list">
-        <article class="item feat" id="audit">
-          <div><span class="tag">Start here</span><h4>Marketing Systems Audit</h4><p class="meta">One-off · about 1 week</p></div>
+      <div>
+        <article class="offer" id="audit">
+          <div><span class="flag">Start here</span><h4>Marketing Systems Audit</h4><p class="cap">One-off → about 1 week</p></div>
           <ul><li>Audit of social channels, content, reporting and workflows</li><li>90-day action plan</li><li>60-minute walkthrough</li><li>Credited 100% toward any retainer booked within 30 days</li></ul>
-          <div class="cost"><span class="amt">2,500<small>AED</small></span><a class="btn fill" href="#contact">Get the Audit</a></div>
+          <div class="price"><div class="amt">2,500<span class="unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="Marketing Systems Audit">Get the Audit <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
-        <article class="item">
-          <div><h4>KPI Dashboard &amp; Reporting Setup</h4><p class="meta">Project · about 2 weeks</p></div>
-          <ul><li>Looker Studio / Google Sheets dashboard for social and sales KPIs</li><li>Monthly report template</li><li>One training session</li></ul>
-          <div class="cost"><span class="amt">4,500<small>AED</small></span><a class="link" href="#contact">Ask about this</a></div>
+        <article class="offer">
+          <div><h4>KPI Dashboard &amp; Reporting Setup</h4><p class="cap">Project → about 2 weeks</p></div>
+          <ul><li>Looker Studio / Google Sheets dashboard for social and sales KPIs</li><li>Monthly report template</li><li>1 training session</li></ul>
+          <div class="price"><div class="amt">4,500<span class="unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="KPI Dashboard &amp; Reporting Setup">Ask about this <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
-        <article class="item">
-          <div><h4>AI Content Workflow Setup</h4><p class="meta">Project · about 2 weeks</p></div>
+        <article class="offer">
+          <div><h4>AI Content Workflow Setup</h4><p class="cap">Project → about 2 weeks</p></div>
           <ul><li>Brand voice prompt library</li><li>AI-assisted content calendar workflow</li><li>SOP and team training (ChatGPT, Claude, Canva)</li></ul>
-          <div class="cost"><span class="amt">3,500<small>AED</small></span><a class="link" href="#contact">Ask about this</a></div>
+          <div class="price"><div class="amt">3,500<span class="unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="AI Content Workflow Setup">Ask about this <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
       </div>
     </div>
 
-    <div class="group">
-      <div class="group-meta">
-        <p class="label">B</p>
+    <div class="tier">
+      <div class="tier-meta">
+        <p class="kicker" style="margin-bottom:10px">B</p>
         <h3>Monthly retainers</h3>
         <p>3-month minimum. Billed monthly in advance.</p>
       </div>
-      <div class="price-list">
-        <article class="item">
-          <div><h4>Social Media Engine: Starter</h4><p class="meta">Monthly · 3-month minimum</p></div>
+      <div>
+        <article class="offer">
+          <div><h4>Social Media Engine: Starter</h4><p class="cap">Monthly → 3-month minimum</p></div>
           <ul><li>Strategy and content calendar</li><li>12 posts a month on 2 platforms</li><li>Community management basics</li><li>Monthly KPI report</li></ul>
-          <div class="cost"><span class="amt">4,000<small>AED / mo</small></span><a class="link" href="#contact">Ask about Starter</a></div>
+          <div class="price"><div class="amt">4,000<span class="unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Social Media Engine: Starter">Ask about Starter <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
-        <article class="item feat">
-          <div><span class="tag">Most popular</span><h4>Social Media Engine: Growth</h4><p class="meta">Monthly · 3-month minimum</p></div>
+        <article class="offer">
+          <div><span class="flag">Most popular</span><h4>Social Media Engine: Growth</h4><p class="cap">Monthly → 3-month minimum</p></div>
           <ul><li>Everything in Starter, plus:</li><li>20 posts a month on 3 platforms</li><li>Reels concepts</li><li>Reputation and review management</li><li>Vendor and creator coordination</li><li>Bi-weekly check-in</li></ul>
-          <div class="cost"><span class="amt">7,500<small>AED / mo</small></span><a class="btn fill" href="#contact">Ask about Growth</a></div>
+          <div class="price"><div class="amt">7,500<span class="unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Social Media Engine: Growth">Ask about Growth <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
-        <article class="item">
-          <div><h4>Fractional Marketing Ops Partner</h4><p class="meta">Monthly · 3-month minimum · 1–2 clients only</p></div>
+        <article class="offer">
+          <div><h4>Fractional Marketing Ops Partner</h4><p class="cap">Monthly → 3-month minimum → 1–2 clients only</p></div>
           <ul><li>Acts as your part-time marketing ops lead</li><li>SOPs and agency/freelancer management</li><li>Dashboards and campaign calendar</li><li>Weekly sync</li></ul>
-          <div class="cost"><span class="amt">9,500<small>AED / mo</small></span><a class="link" href="#contact">Ask about this</a></div>
+          <div class="price"><div class="amt">9,500<span class="unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Fractional Marketing Ops Partner">Ask about this <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a></div>
         </article>
       </div>
     </div>
 
     <div class="terms">
-      <p class="label">Terms</p>
+      <p class="cap">Terms</p>
       <div>
         <p>Prices in AED, exclusive of VAT. The Audit fee is credited 100% toward any retainer booked within 30 days.</p>
         <p>Projects: 50% upfront, 50% on delivery. Retainers: billed monthly in advance.</p>
@@ -454,150 +488,148 @@ footer a:hover{color:var(--ink)}
 </section>
 
 <!-- PRODUCTS -->
-<section id="products" aria-labelledby="h-products">
+<section id="products" aria-labelledby="h-products" style="padding-top:0">
   <div class="wrap">
-    <div class="head">
-      <p class="label">04 — Do it yourself</p>
+    <div class="show">
       <div>
-        <h2 id="h-products">Templates and training for small teams.</h2>
-        <p class="prose">The same tools I use with clients, packaged so your team can run them.</p>
+        <p class="kicker">Do it yourself</p>
+        <h2 id="h-products" class="display">Templates and training.</h2>
       </div>
+      <p class="lede muted" style="align-self:end">The same tools I use with clients, packaged for small teams.</p>
     </div>
+    <figure class="ph ph-wide banner"><img src="images/templates.jpg" width="1800" height="1202" loading="lazy" alt="Pencils, paper and copper binder clips arranged on a white surface"></figure>
     <div class="prods">
       <article class="prod">
-        <p class="label">Template · Sheets / Notion</p>
+        <p class="cap">Template → Google Sheets / Notion</p>
         <h3>Social Content Calendar + KPI Tracker</h3>
         <p>Plan posts, track approvals and log the numbers that matter, all in one place.</p>
         <div class="amt">AED 149</div>
       </article>
       <article class="prod">
-        <p class="label">Template kit</p>
+        <p class="cap">Template kit</p>
         <h3>Marketing SOP Starter Kit</h3>
-        <p>Fifteen SOP templates for small marketing teams, ready to adapt to your brand.</p>
+        <p>15 SOP templates for small marketing teams, ready to adapt to your brand.</p>
         <div class="amt">AED 299</div>
       </article>
       <article class="prod">
-        <p class="label">Workshop · 3 hours · Dubai or online</p>
+        <p class="cap">Workshop → 3 hours → Dubai or online</p>
         <h3>AI for Small Marketing Teams</h3>
         <p>Practical, hands-on GenAI workflows for content, planning and reporting.</p>
-        <div class="amt">AED 499 / seat<small>or AED 3,500 for a private team session</small></div>
+        <div class="amt">AED 499 / seat<span class="unit">or AED 3,500 for a private team session</span></div>
       </article>
     </div>
-    <p class="after">Want a template or a workshop seat? <a class="link" href="#contact">Send me a message</a> and I'll share the details.</p>
+    <p class="after">Want a template or a workshop seat? <a class="textlink" href="#contact" data-topic="Digital products / workshop">Send me a message</a> and I'll share the details.</p>
   </div>
 </section>
 
 <!-- FOUNDING -->
-<section class="band-stone" id="founding" aria-labelledby="h-found">
+<section class="dark" id="founding" aria-labelledby="h-found">
   <div class="wrap found">
     <div>
-      <p class="label" style="color:var(--iron)">05 — Founding clients</p>
-      <h2 id="h-found">Founding Client pricing.</h2>
-      <p class="prose">I'm opening my practice to a small group of founding clients. If you're one of the first five, you get a better rate and help shape how I work.</p>
+      <p class="kicker">Founding clients</p>
+      <h2 id="h-found" class="display chrome">Founding Client pricing.</h2>
+      <p class="lede muted" style="margin-top:28px">I'm opening my practice to a small group of founding clients. If you're one of the first five, you get a better rate and help shape how I work.</p>
       <ul>
         <li><b>20% off the first 3 months</b> of any retainer</li>
         <li>In exchange for a written testimonial and permission to publish a case study</li>
-        <li>Available to the first five clients only</li>
+        <li>Available to the first 5 clients only</li>
       </ul>
-      <a class="btn fill" href="#contact">Ask about a spot <span class="arr">→</span></a>
+      <a class="act" href="#contact" data-topic="Founding Client offer">Ask about a Founding Client spot <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></a>
     </div>
     <!-- Testimonials go here once collected. Use real, approved quotes only. -->
-    <div class="count" aria-label="Five founding client spots">
-      <div class="big">5</div>
-      <p>Founding Client spots available.</p>
+    <div aria-label="Five Founding Client spots available">
+      <div class="five chrome" aria-hidden="true">5</div>
+      <p class="five-cap">Founding Client spots available</p>
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about" aria-labelledby="h-about">
-  <div class="wrap about">
+  <div class="wrap show">
     <div>
-      <!-- HEADSHOT: upload headshot.jpg to the repository, then replace the .photo div with
-           <img src="headshot.jpg" alt="Grishma Gandhi" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px"> -->
-      <div class="photo" role="img" aria-label="Placeholder for a photo of Grishma Gandhi"><span class="initials" aria-hidden="true">G.G.</span><span class="label">Dubai, DIFC</span></div>
-      <div class="facts">
-        <div><span class="label">Based in</span>Dubai (DIFC), UAE. Serving UAE/GCC, and India remotely.</div>
-        <div><span class="label">Languages</span>English, Hindi, Sindhi, Marathi, French (basic)</div>
-        <div><span class="label">Certifications</span>Google Digital Garage (Fundamentals of Digital Marketing) · Claude 101 · 1 Million Prompters (OMP Dubai)</div>
-        <div><span class="label">Education</span>BMS, R. D. National College</div>
+      <!-- HEADSHOT: upload headshot.jpg to the repository, then replace the .portrait div with
+           <img src="headshot.jpg" alt="Grishma Gandhi" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover"> -->
+      <div class="portrait" role="img" aria-label="Placeholder for a photo of Grishma Gandhi">
+        <span class="cap">Grishma Gandhi → Dubai, DIFC</span>
+        <span class="gg chrome" aria-hidden="true">GG</span>
+      </div>
+      <div class="about-facts">
+        <div><span class="cap">Based in</span>Dubai (DIFC), UAE. Serving UAE/GCC, and India remotely.</div>
+        <div><span class="cap">Languages</span>English, Hindi, Sindhi, Marathi, French (basic)</div>
+        <div><span class="cap">Certifications</span>Google Digital Garage (Fundamentals of Digital Marketing) · Claude 101 · 1 Million Prompters (OMP Dubai)</div>
+        <div><span class="cap">Education</span>BMS, R. D. National College</div>
       </div>
     </div>
     <div>
-      <p class="label">06 — About</p>
-      <h2 id="h-about">Hi, I'm Grishma. I make content <i class="serif-i">and</i> I build systems.</h2>
-      <p class="prose">Over 10+ years across India and the UAE, I've moved from social media to client servicing to operations. That mix is rare: most social freelancers can't build systems, and most ops people can't make content. I do both, with practical AI on top.</p>
+      <p class="kicker">About</p>
+      <h2 id="h-about" class="display">Hi, I'm Grishma. I make content and I build systems.</h2>
+      <p class="lede muted" style="margin-top:28px;max-width:56ch">Over 10+ years across India and the UAE, I've moved from social media to client servicing to operations. That mix is rare: most social freelancers can't build systems, and most ops people can't make content. I do both, with practical AI on top.</p>
       <ol class="story">
-        <li><p class="label">Social media</p><div><h3>Big brands and entertainment launches</h3><p>Led social strategy and content for Amazon Prime's <i>The Marvelous Mrs. Maisel</i>, worked on the <i>Veere Di Wedding</i> social project, and handled celebrity and entertainment clients.</p><p class="brands">Duracell India · Oral-B · Old Spice · Standard Chartered Bank · Reliance Energy · Vadilal · Zodiac · Saint-Gobain Weber · content for 25+ brands</p></div></li>
-        <li><p class="label">Client servicing</p><div><h3>Service at scale</h3><p>At Sprout Media in Dubai I ran multi-account social, reputation management and performance reporting. At Zepto I owned retention, escalations and service KPIs, working across ops, logistics and marketing. In total: 250+ client accounts with 95%+ SLA compliance.</p></div></li>
-        <li><p class="label">Operations</p><div><h3>SOPs, dashboards, discipline</h3><p>In operations I build the things that keep a business running: SOPs, KPI dashboards, MIS reporting, budget tracking, vendor management and audit-ready documentation across 20+ stakeholders.</p></div></li>
-        <li><p class="label">AI</p><div><h3>Practical GenAI workflows</h3><p>Today I bring generative AI into everyday marketing work: brand voice prompt libraries, AI-assisted calendars and team training, always with a human check before anything goes live.</p></div></li>
+        <li><span class="k">Social media</span><div><h3>Big brands and entertainment launches</h3><p>Led social strategy and content for Amazon Prime's <i>The Marvelous Mrs. Maisel</i>, worked on the <i>Veere Di Wedding</i> social project, and handled celebrity and entertainment clients.</p><p class="brands">Duracell India · Oral-B · Old Spice · Standard Chartered Bank · Reliance Energy · Vadilal · Zodiac · Saint-Gobain Weber · content for 25+ brands</p></div></li>
+        <li><span class="k">Client servicing</span><div><h3>Service at scale</h3><p>At Sprout Media in Dubai I ran multi-account social, reputation management and performance reporting. At Zepto I owned retention, escalations and service KPIs, working across ops, logistics and marketing. In total: 250+ client accounts with 95%+ SLA compliance.</p></div></li>
+        <li><span class="k">Operations</span><div><h3>SOPs, dashboards, discipline</h3><p>In operations I build the things that keep a business running: SOPs, KPI dashboards, MIS reporting, budget tracking, vendor management and audit-ready documentation across 20+ stakeholders.</p></div></li>
+        <li><span class="k">AI</span><div><h3>Practical GenAI workflows</h3><p>Today I bring generative AI into everyday marketing work: brand voice prompt libraries, AI-assisted calendars and team training, always with a human check before anything goes live.</p></div></li>
       </ol>
     </div>
   </div>
 </section>
 
 <!-- WHO -->
-<section class="band-linen" id="who" aria-labelledby="h-who">
+<section id="who" aria-labelledby="h-who" style="padding-top:0">
   <div class="wrap">
-    <div class="head">
-      <p class="label">07 — Who I work with</p>
+    <div class="show">
       <div>
-        <h2 id="h-who">Founder-led businesses, 5–50 people.</h2>
-        <p class="prose">Brands in Dubai and the UAE with no senior marketing lead, or a one- or two-person team that needs structure.</p>
+        <p class="kicker">Who I work with</p>
+        <h2 id="h-who" class="display">Founder-led, 5–50 people.</h2>
       </div>
+      <p class="lede muted" style="align-self:end">Businesses in Dubai and the UAE with no senior marketing lead, or a 1–2 person team that needs structure.</p>
     </div>
-    <div class="who">
-      <div><h3>F&amp;B</h3><p>Cafés and restaurants that need a steady feed and a clear view of what fills tables.</p></div>
-      <div><h3>Beauty &amp; wellness</h3><p>Clinics and salons where reviews, reputation and rebookings matter.</p></div>
-      <div><h3>Boutique real estate</h3><p>Agencies that need consistent listings content and lead reporting.</p></div>
-      <div><h3>D2C &amp; e-commerce</h3><p>Brands that want social tied to sales, not just likes.</p></div>
-      <div><h3>Small agencies</h3><p>An extra pair of ops hands, white-label, when you're stretched.</p></div>
-    </div>
-    <p class="fit">I also work remotely with D2C brands in India.</p>
+    <ul class="who">
+      <li><figure class="ph ph-45"><img src="images/fnb.jpg" width="800" height="640" loading="lazy" alt="A white cup of coffee on a white surface"></figure><h3>F&amp;B</h3><p>Cafés and restaurants that need a steady feed and a clear view of what fills tables.</p></li>
+      <li><figure class="ph ph-45"><img src="images/beauty.jpg" width="700" height="1050" loading="lazy" alt="A white pump bottle of skincare on soft fabric"></figure><h3>Beauty and wellness</h3><p>Clinics and salons where reviews, reputation and rebookings matter.</p></li>
+      <li><figure class="ph ph-45"><img src="images/realestate.jpg" width="700" height="1050" loading="lazy" alt="A bright, minimal interior with white blinds and a red accent wall"></figure><h3>Boutique real estate</h3><p>Agencies that need consistent listings content and lead reporting.</p></li>
+      <li><figure class="ph ph-45"><img src="images/ecommerce.jpg" width="800" height="533" loading="lazy" alt="A plain kraft cardboard box on a white background"></figure><h3>D2C and e-commerce</h3><p>Brands that want social tied to sales, not just likes.</p></li>
+      <li><figure class="ph ph-45"><img src="images/agency.jpg" width="800" height="533" loading="lazy" alt="A minimal white desk and chair in a bright studio"></figure><h3>Small agencies</h3><p>An extra pair of ops hands, white-label, when you're stretched.</p></li>
+    </ul>
+    <p class="after">I also work remotely with D2C brands in India.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" aria-labelledby="h-faq">
-  <div class="wrap">
-    <div class="head">
-      <p class="label">08 — Questions</p>
-      <div>
-        <h2 id="h-faq">Questions founders ask.</h2>
-        <p class="prose">Something else on your mind? <a class="link" href="#contact">Ask me directly.</a></p>
-      </div>
+<section id="faq" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap show">
+    <div>
+      <p class="kicker">Questions</p>
+      <h2 id="h-faq" class="display">Questions founders ask.</h2>
+      <p class="lede muted" style="margin-top:28px">Something else on your mind? <a class="textlink" href="#contact">Ask me directly.</a></p>
     </div>
-    <div class="head" style="margin-bottom:0">
-      <span></span>
-      <div class="faq">
-        <details name="faq"><summary>How much time do you have for my business?</summary><p>I run this practice alongside a full-time operations role, so I keep my client list deliberately small. Every engagement has a written scope, agreed response times and a fixed check-in rhythm, so you always know when you'll hear from me. Most work is async, with calls booked at times that suit both of us.</p></details>
-        <details name="faq"><summary>How long does each project take?</summary><p>The Marketing Systems Audit takes about 1 week. The KPI Dashboard &amp; Reporting Setup and the AI Content Workflow Setup take about 2 weeks each. Retainers run for a 3-month minimum, so we have time to set the system up and see results in the numbers.</p></details>
-        <details name="faq"><summary>Do we sign a contract?</summary><p>Yes. Before we start, you get a short written agreement covering scope, deliverables, timelines, fees and what's out of scope. Nothing starts until we've both signed it.</p></details>
-        <details name="faq"><summary>What are the payment terms?</summary><p>Projects are 50% upfront and 50% on delivery. Retainers are billed monthly in advance. All prices are in AED, exclusive of VAT. If you book a retainer within 30 days of your Audit, the Audit fee is credited 100% toward it.</p></details>
-        <details name="faq"><summary>Do you work in person or remotely?</summary><p>I'm based in Dubai (DIFC) and work with clients across the UAE and GCC, in person where it helps and online otherwise. I also work remotely with brands in India.</p></details>
-        <details name="faq"><summary>Which tools do you use?</summary><p>Looker Studio and Google Sheets for dashboards and reports, Google Sheets or Notion for calendars and trackers, and ChatGPT, Claude and Canva for AI-assisted content. I'm happy to work inside the tools your team already uses.</p></details>
-        <details name="faq"><summary>What happens on the free Marketing Clarity Call?</summary><p>30 minutes on your current marketing. We find your top three gaps and I tell you honestly what I'd fix first, whether or not you work with me.</p></details>
-      </div>
+    <div class="faq">
+      <details name="faq"><summary>How much time do you have for my business?</summary><p>I run this practice alongside a full-time operations role, so I keep my client list deliberately small. Every engagement has a written scope, agreed response times and a fixed check-in rhythm, so you always know when you'll hear from me. Most work is async, with calls booked at times that suit both of us.</p></details>
+      <details name="faq"><summary>How long does each project take?</summary><p>The Marketing Systems Audit takes about 1 week. The KPI Dashboard &amp; Reporting Setup and the AI Content Workflow Setup take about 2 weeks each. Retainers run for a 3-month minimum, so we have time to set the system up and see results in the numbers.</p></details>
+      <details name="faq"><summary>Do we sign a contract?</summary><p>Yes. Before we start, you get a short written agreement covering scope, deliverables, timelines, fees and what's out of scope. Nothing starts until we've both signed it.</p></details>
+      <details name="faq"><summary>What are the payment terms?</summary><p>Projects are 50% upfront and 50% on delivery. Retainers are billed monthly in advance. All prices are in AED, exclusive of VAT. If you book a retainer within 30 days of your Audit, the Audit fee is credited 100% toward it.</p></details>
+      <details name="faq"><summary>Do you work in person or remotely?</summary><p>I'm based in Dubai (DIFC) and work with clients across the UAE and GCC, in person where it helps and online otherwise. I also work remotely with brands in India.</p></details>
+      <details name="faq"><summary>Which tools do you use?</summary><p>Looker Studio and Google Sheets for dashboards and reports, Google Sheets or Notion for calendars and trackers, and ChatGPT, Claude and Canva for AI-assisted content. I'm happy to work inside the tools your team already uses.</p></details>
+      <details name="faq"><summary>What happens on the free Marketing Clarity Call?</summary><p>30 minutes on your current marketing. We find your top 3 gaps and I tell you honestly what I'd fix first, whether or not you work with me.</p></details>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section class="band-linen" id="contact" aria-labelledby="h-contact">
-  <div class="wrap contact">
-    <div>
-      <p class="label">09 — Contact</p>
-      <h2 id="h-contact">Let's make your marketing run like operations.</h2>
-      <p class="prose">Book a free 30-minute Clarity Call or ask about the Audit. Send the form and I'll reply within one working day, or message me directly.</p>
-      <ul class="ways">
-        <li><a href="https://wa.me/971526406710" rel="noopener" target="_blank"><span class="label">WhatsApp</span><span>+971 52 640 6710</span><span class="arr">↗</span></a></li>
-        <li><a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank"><span class="label">LinkedIn</span><span>in/grishmagandhi</span><span class="arr">↗</span></a></li>
-      </ul>
-    </div>
-    <div>
-      <form class="formbox" id="enquiry" novalidate aria-labelledby="formT">
-        <p class="label" id="formT">Send an enquiry</p>
+<!-- CONTACT: dramatic exit -->
+<section class="dark contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2 id="h-contact" class="chrome">Let's make your marketing run like operations.</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="lede muted">Book a free 30-minute Marketing Clarity Call, or ask about the Marketing Systems Audit. Send the form, or message me directly.</p>
+        <ul class="ways">
+          <li><a href="https://wa.me/971526406710" rel="noopener" target="_blank"><span class="cap">WhatsApp</span><span>+971 52 640 6710</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank"><span class="cap">LinkedIn</span><span>in/grishmagandhi</span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <form id="enquiry" novalidate aria-label="Send an enquiry">
         <div class="row2">
           <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
           <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
@@ -621,12 +653,12 @@ footer a:hover{color:var(--ink)}
         </div>
         <label for="f-msg">What's going on with your marketing right now?<textarea id="f-msg" name="message" required></textarea></label>
         <div class="formfoot">
-          <button class="btn fill" type="submit">Write my email <span class="arr">→</span></button>
-          <button class="link reveal" type="button" id="reveal">Show email address</button>
+          <button class="act" type="submit">Write my email <svg class="larr" aria-hidden="true"><use href="#larr"/></svg></button>
+          <button class="reveal" type="button" id="reveal">Show email address</button>
         </div>
         <p id="status" role="status" aria-live="polite"></p>
+        <p class="formnote">The button opens your email app with your message ready to send. Nothing is stored on this site.</p>
       </form>
-      <p class="formnote">The button opens your email app with your message ready to send. Nothing is stored on this site.</p>
     </div>
   </div>
 </section>
@@ -634,14 +666,18 @@ footer a:hover{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Grishma Gandhi · Dubai, UAE</span>
+    <span>© 2026 Grishma Gandhi → Dubai, UAE</span>
     <span><a href="#contact">Send an enquiry</a> · <a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">LinkedIn</a> · <a href="#top">Back to top ↑</a></span>
+    <span class="credits">Photos from <a href="https://unsplash.com/" rel="noopener" target="_blank">Unsplash</a>: Akinyemi Gbadamosi, Aliona Zahrai, Joanna Kosinska, Denis Żak, Sincerely Media, Jean-Philippe Delberghe, Giorgio Trovato, Bench Accounting.</span>
   </div>
 </footer>
 
 <script>
 {
-  const btn = document.getElementById('menuBtn'), list = document.getElementById('navList');
+  const $ = id => document.getElementById(id);
+
+  // mobile menu
+  const btn = $('menuBtn'), list = $('navList');
   const close = () => { list.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
   btn.addEventListener('click', () => btn.setAttribute('aria-expanded', list.classList.toggle('open')));
   list.addEventListener('click', e => { if (e.target.closest('a')) close(); });
@@ -649,8 +685,7 @@ footer a:hover{color:var(--ink)}
 
   // Email address is stored scrambled and only assembled on click, so scrapers reading the page can't harvest it.
   const addr = () => String.fromCharCode(...[109, 111, 99, 46, 108, 105, 97, 109, 103, 64, 54, 50, 103, 46, 97, 109, 104, 115, 105, 114, 103].reverse());
-  const $ = id => document.getElementById(id);
-  const form = $('enquiry'), status = $('status');
+  const form = $('enquiry'), status = $('status'), sel = $('f-int');
   const show = text => { status.textContent = ''; const a = document.createElement('a'); a.href = 'mailto:' + addr(); a.textContent = addr(); status.append(text, a, '.'); };
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -660,7 +695,7 @@ footer a:hover{color:var(--ink)}
       (!name ? $('f-name') : !email ? $('f-email') : $('f-msg')).focus();
       return;
     }
-    const biz = $('f-biz').value.trim(), topic = $('f-int').value;
+    const biz = $('f-biz').value.trim(), topic = sel.value;
     const subject = `Website enquiry: ${topic}${biz ? ' | ' + biz : ''}`;
     const body = `Hi Grishma,\n\n${msg}\n\nName: ${name}\nEmail: ${email}${biz ? '\nBusiness: ' + biz : ''}\nInterested in: ${topic}`;
     location.href = `mailto:${addr()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -668,13 +703,10 @@ footer a:hover{color:var(--ink)}
   });
   $('reveal').addEventListener('click', () => show('You can email me at '));
 
-  // Buttons like "Ask about Growth" pre-select the matching topic
-  const map = { 'Get the Audit': 'Marketing Systems Audit', 'Ask about Starter': 'Social Media Engine: Starter', 'Ask about Growth': 'Social Media Engine: Growth', 'Ask about a spot': 'Founding Client offer' };
+  // links to the contact section pre-select the matching topic
   document.querySelectorAll('a[href="#contact"]').forEach(a => a.addEventListener('click', () => {
-    const t = a.textContent.replace('→', '').trim();
-    const card = a.closest('.item')?.querySelector('h4')?.textContent;
-    const v = map[t] || card || (a.closest('#products') ? 'Digital products / workshop' : 'Free 30-min Marketing Clarity Call');
-    const sel = $('f-int'); if ([...sel.options].some(o => o.text === v)) sel.value = v;
+    const v = a.dataset.topic || 'Free 30-min Marketing Clarity Call';
+    if ([...sel.options].some(o => o.text === v)) sel.value = v;
   }));
 }
 </script>
