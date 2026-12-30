@@ -258,6 +258,7 @@ section{padding-block:var(--gap)}
 .portrait{aspect-ratio:4/5;border-radius:24px;background:var(--rust);color:var(--cream);display:flex;flex-direction:column;justify-content:space-between;padding:24px}
 .portrait .gg{font:400 clamp(140px,16vw,240px)/.8 var(--serif);font-style:italic}
 .portrait .cap{color:#ecd6c8}
+.headshot{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;background:#e9dfd2}
 .about-facts{margin-top:24px}
 .about-facts div{padding:12px 0;border-top:1px solid var(--ash);font-size:16px}
 .about-facts .cap{display:block;margin-bottom:2px}
@@ -266,7 +267,7 @@ section{padding-block:var(--gap)}
 .story .k{color:var(--rust)}
 .story h3{font:400 32px/1.05 var(--serif);margin-bottom:10px}
 .story p{font-size:17px;color:#333;margin:0 0 10px}
-@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.portrait{max-width:440px}}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.headshot{max-width:440px}}
 @media(max-width:640px){.story li{grid-template-columns:minmax(0,1fr);gap:8px}}
 
 /* who: portfolio tiles */
@@ -612,12 +613,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 <section id="about" aria-labelledby="h-about" style="padding-top:0">
   <div class="wrap about">
     <div>
-      <!-- HEADSHOT: upload images/headshot.jpg, then replace the .portrait div with
-           <img src="images/headshot.jpg" alt="Grishma Gandhi" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px"> -->
-      <div class="portrait" role="img" aria-label="Placeholder for a photo of Grishma Gandhi">
-        <span class="cap">Grishma Gandhi · Dubai, DIFC</span>
-        <span class="gg" aria-hidden="true">GG</span>
-      </div>
+      <img class="headshot" src="images/headshot.jpg" width="819" height="1024" loading="lazy" alt="Grishma Gandhi, marketing systems consultant">
       <div class="about-facts">
         <div><span class="cap">Based in</span>Dubai (DIFC), UAE. Serving UAE/GCC, and India remotely.</div>
         <div><span class="cap">Languages</span>English, Hindi, Sindhi, Marathi, French (basic)</div>
