@@ -319,6 +319,12 @@ form input:focus,form select:focus,form textarea:focus{outline:none;border-botto
 #status{font-size:16px;color:#d9d6cf;margin:0}
 #status:empty{display:none}
 #status a{color:var(--cream)}
+.formfoot .submit.main{background:var(--cream);color:var(--black)}
+.formfoot .submit.main:hover{background:#e7c9b6;border-color:#e7c9b6}
+form input[type=date]{color-scheme:dark}
+.wafloat{position:fixed;right:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,28px);z-index:40;display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:1000px;background:var(--rust);color:var(--cream);border:1px solid var(--cream);font:400 14px/1.2 var(--mono);letter-spacing:.42px;text-transform:uppercase;text-decoration:none;transition:opacity .2s}
+.wafloat:hover{background:var(--black)}
+.wafloat.away{opacity:0;visibility:hidden;pointer-events:none}
 .formnote{font:400 12px/1.6 var(--mono);letter-spacing:.36px;text-transform:uppercase;color:#8d8b86;margin:0}
 @media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
@@ -330,7 +336,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .credits{flex-basis:100%;font-size:12px;letter-spacing:.36px;color:#77756f}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee .track{animation:none}.pill,.ic,.faq summary::after{transition:none}}
-@media print{.top,.overlay,form,.marquee{display:none}.hero,.contact,.field,footer{background:none;color:#000}.hero>img,.hero::before{display:none}}
+@media print{.wafloat,.top,.overlay,form,.marquee{display:none}.hero,.contact,.field,footer{background:none;color:#000}.hero>img,.hero::before{display:none}}
 </style>
 </head>
 <body>
@@ -364,7 +370,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   </nav>
   <div class="meta">
     <span>Dubai, UAE</span>
-    <a href="https://wa.me/971526406710" rel="noopener" target="_blank">WhatsApp ↗</a>
+    <a href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">WhatsApp ↗</a>
     <a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">LinkedIn ↗</a>
   </div>
 </div>
@@ -681,16 +687,16 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
     <h2 id="h-contact">Let's make your marketing run like <em>operations.</em></h2>
     <div class="contact-grid">
       <div>
-        <p class="lede soft">Book a free 30-minute Marketing Clarity Call, or ask about the Marketing Systems Audit. Send the form, or message me directly.</p>
+        <p class="lede soft">Book a free 30-minute Marketing Clarity Call, or ask about the Marketing Systems Audit. Choose a day and time that suit you, and I'll confirm by message.</p>
         <ul class="ways">
-          <li><span class="cap">WhatsApp</span><a href="https://wa.me/971526406710" rel="noopener" target="_blank">+971 52 640 6710 ↗</a></li>
+          <li><span class="cap">WhatsApp</span><a href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">+971 52 640 6710 ↗</a></li>
           <li><span class="cap">LinkedIn</span><a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">in/grishmagandhi ↗</a></li>
         </ul>
       </div>
-      <form id="enquiry" novalidate aria-label="Send an enquiry">
+      <form id="book" novalidate aria-label="Book a call or send an enquiry">
         <div class="row2">
           <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
-          <label for="f-email">Your email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+          <label for="f-email">Your email (optional on WhatsApp)<input id="f-email" name="email" type="email" autocomplete="email"></label>
         </div>
         <div class="row2">
           <label for="f-biz">Business<input id="f-biz" name="business" autocomplete="organization"></label>
@@ -711,19 +717,33 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
             </select>
           </label>
         </div>
-        <label for="f-msg">What's going on with your marketing right now?<textarea id="f-msg" name="message" required></textarea></label>
+        <div class="row2">
+          <label for="f-day">Preferred day for a call<input id="f-day" name="day" type="date"></label>
+          <label for="f-time">Preferred time (Dubai)
+            <select id="f-time" name="time">
+              <option value="">Any time</option>
+              <option>Morning, 9am to 12pm</option>
+              <option>Afternoon, 12pm to 5pm</option>
+              <option>Evening, 5pm to 8pm</option>
+            </select>
+          </label>
+        </div>
+        <label for="f-msg">What's going on with your marketing right now? (optional)<textarea id="f-msg" name="message"></textarea></label>
         <div class="formfoot">
-          <button class="submit" type="submit">Write my email <svg class="dia" aria-hidden="true"><use href="#dia"/></svg></button>
+          <button class="submit main" type="submit">Send on WhatsApp <svg class="dia" aria-hidden="true"><use href="#dia"/></svg></button>
+          <button class="submit" type="button" id="byEmail">Send by email</button>
           <button class="reveal" type="button" id="reveal">Show email address</button>
         </div>
         <p id="status" role="status" aria-live="polite"></p>
-        <p class="formnote">The button opens your email app with your message ready to send. Nothing is stored on this site.</p>
+        <p class="formnote">WhatsApp or your email app opens with your message ready. Press send there and it reaches me. Nothing is stored on this site.</p>
       </form>
     </div>
   </div>
   <p class="footmark" aria-hidden="true">Grishma Gandhi</p>
 </section>
 </main>
+
+<a class="wafloat" id="waFloat" href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">WhatsApp me</a>
 
 <footer>
   <div class="wrap">
@@ -753,22 +773,49 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 
   // Email address is stored scrambled and only assembled on click, so scrapers reading the page can't harvest it.
   const addr = () => String.fromCharCode(...[109, 111, 99, 46, 108, 105, 97, 109, 103, 64, 54, 50, 103, 46, 97, 109, 104, 115, 105, 114, 103].reverse());
-  const form = $('enquiry'), status = $('status'), sel = $('f-int');
+  const form = $('book'), status = $('status'), sel = $('f-int');
   const show = text => { status.textContent = ''; const a = document.createElement('a'); a.href = 'mailto:' + addr(); a.textContent = addr(); status.append(text, a, '.'); };
+  const val = id => $(id).value.trim();
+  const now = new Date();
+  $('f-day').min = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+  const need = (id, text) => { status.textContent = text; $(id).focus(); return false; };
+  const check = byEmail => {
+    if (!val('f-name')) return need('f-name', 'Please add your name.');
+    if (byEmail && !val('f-email')) return need('f-email', 'Please add your email so I can reply.');
+    if (val('f-email') && !$('f-email').checkValidity()) return need('f-email', 'Please check your email address.');
+    if (!$('f-day').checkValidity()) return need('f-day', 'Please choose today or a later date.');
+    return true;
+  };
+  const message = () => {
+    const day = val('f-day'), time = val('f-time');
+    const nice = day && new Date(day + 'T12:00').toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'});
+    return ['Hi Grishma, I found you through your website.', '',
+      `Name: ${val('f-name')}`,
+      val('f-biz') && `Business: ${val('f-biz')}`,
+      val('f-email') && `Email: ${val('f-email')}`,
+      `Interested in: ${sel.value}`,
+      (day || time) && `Preferred call time: ${[nice, time].filter(Boolean).join(', ')}${time ? ' (Dubai time)' : ''}`,
+      val('f-msg') && `\n${val('f-msg')}`
+    ].filter((x, i) => x || i === 1).join('\n');
+  };
   form.addEventListener('submit', e => {
     e.preventDefault();
-    const name = $('f-name').value.trim(), email = $('f-email').value.trim(), msg = $('f-msg').value.trim();
-    if (!name || !email || !msg) {
-      status.textContent = 'Please add your name, your email and a short message.';
-      (!name ? $('f-name') : !email ? $('f-email') : $('f-msg')).focus();
-      return;
-    }
-    const biz = $('f-biz').value.trim(), topic = sel.value;
-    const subject = `Website enquiry: ${topic}${biz ? ' | ' + biz : ''}`;
-    const body = `Hi Grishma,\n\n${msg}\n\nName: ${name}\nEmail: ${email}${biz ? '\nBusiness: ' + biz : ''}\nInterested in: ${topic}`;
-    location.href = `mailto:${addr()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (!check(false)) return;
+    const url = 'https://wa.me/971526406710?text=' + encodeURIComponent(message());
+    window.open(url, '_blank', 'noopener');
+    status.textContent = 'WhatsApp should open with your message. Press send there. If it didn\u2019t open, ';
+    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'tap here'; status.append(a, '.');
+  });
+  $('byEmail').addEventListener('click', () => {
+    if (!check(true)) return;
+    const subject = `Website enquiry: ${sel.value}${val('f-biz') ? ' | ' + val('f-biz') : ''}`;
+    location.href = `mailto:${addr()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message())}`;
     show('Your email app should open with the message ready. If it didn\u2019t, write to ');
   });
+
+  // the floating WhatsApp button steps aside once the contact section is on screen
+  new IntersectionObserver(([x]) => $('waFloat').classList.toggle('away', x.isIntersecting)).observe($('contact'));
+
   $('reveal').addEventListener('click', () => show('You can email me at '));
 
   // links to the contact section pre-select the matching topic
