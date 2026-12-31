@@ -34,7 +34,6 @@
       "@id": "#grishma",
       "name": "Grishma Gandhi",
       "jobTitle": "Marketing systems consultant",
-      "telephone": "+971526406710",
       "sameAs": ["https://www.linkedin.com/in/grishmagandhi/"],
       "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
       "knowsLanguage": ["English", "Hindi", "Sindhi", "Marathi", "French"],
@@ -47,7 +46,6 @@
       "slogan": "Marketing that runs like operations.",
       "description": "I help founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.",
       "founder": {"@id": "#grishma"},
-      "telephone": "+971526406710",
       "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
       "areaServed": ["United Arab Emirates", "GCC", "India"],
       "sameAs": ["https://www.linkedin.com/in/grishmagandhi/"],
@@ -304,31 +302,19 @@ section{padding-block:var(--gap)}
 .ways li:last-child{border-bottom:1px solid #2f2f2f}
 .ways a{display:block;text-decoration:none;font:400 40px/40px var(--serif);margin-top:8px}
 .ways a:hover{font-style:italic}
-form{display:grid;gap:24px}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
-form label{display:grid;gap:6px;font:400 12px/1.6 var(--mono);letter-spacing:.36px;text-transform:uppercase;color:#a9a7a1}
-form input,form select,form textarea{font:400 20px/24px var(--sans);color:var(--cream);background:transparent;border:0;border-bottom:1px solid var(--ash);border-radius:0;padding:11px 0;width:100%;min-height:48px}
-form select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fbfaf6' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right 4px center;padding-right:28px;cursor:pointer}
-form select option{color:#000}
-form textarea{min-height:120px;resize:vertical}
-form input:focus,form select:focus,form textarea:focus{outline:none;border-bottom-color:var(--cream)}
-.formfoot{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:6px}
-.submit{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--cream);border:1px solid var(--cream);border-radius:7px;padding:8px 20px;min-height:44px;font:400 14px/1.2 var(--mono);letter-spacing:.42px;text-transform:uppercase;cursor:pointer}
-.submit:hover{background:var(--cream);color:var(--black)}
-.reveal{background:none;border:0;border-bottom:1px solid var(--cream);border-radius:0;color:var(--cream);font:400 14px/1.4 var(--mono);letter-spacing:.42px;text-transform:uppercase;padding:0 0 2px;cursor:pointer}
-.reveal:hover{color:#e7c9b6;border-color:#e7c9b6}
-#status{font-size:16px;color:#d9d6cf;margin:0}
-#status:empty{display:none}
-#status a{color:var(--cream)}
-.formfoot .submit.main{background:var(--cream);color:var(--black)}
-.formfoot .submit.main:hover{background:#e7c9b6;border-color:#e7c9b6}
-form input[type=date]{color-scheme:dark}
+.contact .pill.book{background:var(--cream);color:var(--black);margin-top:12px;padding:18px 40px}
+.contact .pill.book:hover{background:#e7c9b6;border-color:#e7c9b6}
+.contact .pill.book:hover>*{color:var(--black)}
+.callsteps{list-style:none;margin:0;padding:0}
+.callsteps li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:16px;padding:22px 0;border-top:1px solid #2f2f2f}
+.callsteps li:last-child{border-bottom:1px solid #2f2f2f}
+.callsteps .cap{color:#a9a7a1;padding-top:8px}
+.callsteps h3{font:400 34px/1.05 var(--serif);margin-bottom:8px}
+.callsteps p{color:#c9c6bf;font-size:17px;margin:0}
 .wafloat{position:fixed;right:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,28px);z-index:40;display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:1000px;background:var(--rust);color:var(--cream);border:1px solid var(--cream);font:400 14px/1.2 var(--mono);letter-spacing:.42px;text-transform:uppercase;text-decoration:none;transition:opacity .2s}
 .wafloat:hover{background:var(--black)}
 .wafloat.away{opacity:0;visibility:hidden;pointer-events:none}
-.formnote{font:400 12px/1.6 var(--mono);letter-spacing:.36px;text-transform:uppercase;color:#8d8b86;margin:0}
 @media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
 .footmark{font:400 13.4vw/.9 var(--serif);text-align:center;white-space:nowrap;margin:clamp(72px,9vw,130px) 0 0;color:var(--cream)}
 footer{background:var(--black);color:#a9a7a1;font:400 16px/1.5 var(--mono);padding:24px 0 32px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;border-top:1px solid #2f2f2f;padding-top:22px}
@@ -337,7 +323,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .credits{flex-basis:100%;font-size:12px;letter-spacing:.36px;color:#77756f}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee .track{animation:none}.pill,.ic,.faq summary::after{transition:none}}
-@media print{.wafloat,.top,.overlay,form,.marquee{display:none}.hero,.contact,.field,footer{background:none;color:#000}.hero>img,.hero::before{display:none}}
+@media print{.wafloat,.top,.overlay,.marquee{display:none}.hero,.contact,.field,footer{background:none;color:#000}.hero>img,.hero::before{display:none}}
 </style>
 </head>
 <body>
@@ -351,7 +337,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   <div class="bar">
     <a class="brand" href="#top">Grishma Gandhi</a>
     <button class="navlink" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
-    <a class="pill" href="#contact"><span class="lbl">Book a free call</span></a>
+    <a class="pill" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="lbl">Book a free call</span></a>
   </div>
 </header>
 
@@ -371,7 +357,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   </nav>
   <div class="meta">
     <span>Dubai, UAE</span>
-    <a href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">WhatsApp ↗</a>
+    <a href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener">Book a call ↗</a>
     <a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">LinkedIn ↗</a>
   </div>
 </div>
@@ -387,7 +373,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
     <h1 id="h-hero">Marketing that runs like operations.</h1>
     <p class="sub">I help founder-led brands in the UAE turn scattered social media and marketing into a measurable, AI-assisted system: consistent content, clear KPIs, and SOPs your team can actually follow.</p>
     <div class="hero-acts on-dark">
-      <a class="pill" href="#contact"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Book a free Marketing Clarity Call</span></a>
+      <a class="pill" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Book a free Marketing Clarity Call</span></a>
       <a class="arrowlink" href="#audit"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Get the Audit</a>
     </div>
   </div>
@@ -467,7 +453,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
       <p class="label">Free · 30 minutes</p>
       <h3>Marketing Clarity Call</h3>
       <p class="soft">We diagnose your top 3 marketing gaps. Honest advice, no heavy sales pitch.</p>
-      <a class="pill" href="#contact"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Book the call</span></a>
+      <a class="pill" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Book the call</span></a>
     </div>
     <figure><img src="images/services.jpg" width="1000" height="1500" loading="lazy" alt=""></figure>
   </div>
@@ -483,17 +469,17 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
         <article class="offer" id="audit">
           <div><span class="flag">Start here</span><h4>Marketing Systems Audit</h4><p class="cap">One-off · about 1 week</p></div>
           <ul><li>Audit of social channels, content, reporting and workflows</li><li>90-day action plan</li><li>60-minute walkthrough</li><li>Credited 100% toward any retainer booked within 30 days</li></ul>
-          <div class="price"><div class="amt">2,500<span class="cap unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="Marketing Systems Audit"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Get the Audit</a></div>
+          <div class="price"><div class="amt">2,500<span class="cap unit">AED</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Get the Audit</a></div>
         </article>
         <article class="offer">
           <div><h4>KPI Dashboard &amp; Reporting Setup</h4><p class="cap">Project · about 2 weeks</p></div>
           <ul><li>Looker Studio / Google Sheets dashboard for social and sales KPIs</li><li>Monthly report template</li><li>1 training session</li></ul>
-          <div class="price"><div class="amt">4,500<span class="cap unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="KPI Dashboard &amp; Reporting Setup"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
+          <div class="price"><div class="amt">4,500<span class="cap unit">AED</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
         </article>
         <article class="offer">
           <div><h4>AI Content Workflow Setup</h4><p class="cap">Project · about 2 weeks</p></div>
           <ul><li>Brand voice prompt library</li><li>AI-assisted content calendar workflow</li><li>SOP and team training (ChatGPT, Claude, Canva)</li></ul>
-          <div class="price"><div class="amt">3,500<span class="cap unit">AED</span></div><a class="arrowlink" href="#contact" data-topic="AI Content Workflow Setup"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
+          <div class="price"><div class="amt">3,500<span class="cap unit">AED</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
         </article>
       </div>
     </div>
@@ -508,17 +494,17 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
         <article class="offer">
           <div><h4>Social Media Engine: Starter</h4><p class="cap">Monthly · 3-month minimum</p></div>
           <ul><li>Strategy and content calendar</li><li>12 posts a month on 2 platforms</li><li>Community management basics</li><li>Monthly KPI report</li></ul>
-          <div class="price"><div class="amt">4,000<span class="cap unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Social Media Engine: Starter"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about Starter</a></div>
+          <div class="price"><div class="amt">4,000<span class="cap unit">AED / month</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about Starter</a></div>
         </article>
         <article class="offer">
           <div><span class="flag">Most popular</span><h4>Social Media Engine: Growth</h4><p class="cap">Monthly · 3-month minimum</p></div>
           <ul><li>Everything in Starter, plus:</li><li>20 posts a month on 3 platforms</li><li>Reels concepts</li><li>Reputation and review management</li><li>Vendor and creator coordination</li><li>Bi-weekly check-in</li></ul>
-          <div class="price"><div class="amt">7,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Social Media Engine: Growth"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about Growth</a></div>
+          <div class="price"><div class="amt">7,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about Growth</a></div>
         </article>
         <article class="offer">
           <div><h4>Fractional Marketing Ops Partner</h4><p class="cap">Monthly · 3-month minimum · 1–2 clients only</p></div>
           <ul><li>Acts as your part-time marketing ops lead</li><li>SOPs and agency/freelancer management</li><li>Dashboards and campaign calendar</li><li>Weekly sync</li></ul>
-          <div class="price"><div class="amt">9,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Fractional Marketing Ops Partner"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
+          <div class="price"><div class="amt">9,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
         </article>
       </div>
     </div>
@@ -533,12 +519,12 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
         <article class="offer" id="community">
           <div><span class="flag">New</span><h4>Community Building</h4><p class="cap">Monthly · 3-month minimum</p></div>
           <ul><li>Community strategy and the right home for it: WhatsApp Communities, Instagram broadcast channels, Discord or LinkedIn</li><li>Set-up, house rules and moderation SOPs</li><li>Weekly engagement calendar: prompts, events, live Q&amp;As</li><li>Member onboarding, ambassador and UGC programme</li><li>Monthly community health report: growth, active members, retention</li></ul>
-          <div class="price"><div class="amt">4,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Community Building"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
+          <div class="price"><div class="amt">4,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
         </article>
         <article class="offer" id="reddit">
           <div><span class="flag">New</span><h4>Reddit Marketing</h4><p class="cap">Monthly · 3-month minimum</p></div>
           <ul><li>Subreddit research: where your customers talk, and each community's rules</li><li>Brand profile set-up and a posting playbook</li><li>Helpful posts, replies and AMAs in your voice, openly as your brand, never fake accounts</li><li>Brand-mention and conversation monitoring</li><li>Optional Reddit Ads set-up</li><li>Monthly report: traffic, mentions and leads from Reddit</li></ul>
-          <div class="price"><div class="amt">3,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="#contact" data-topic="Reddit Marketing"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
+          <div class="price"><div class="amt">3,500<span class="cap unit">AED / month</span></div><a class="arrowlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><span class="ic"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg></span>Ask about this</a></div>
         </article>
       </div>
     </div>
@@ -584,7 +570,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
         <div class="amt">AED 499 / seat<span class="cap unit">or AED 3,500 for a private team session</span></div>
       </article>
     </div>
-    <p class="after">Want a template or a workshop seat? <a class="textlink" href="#contact" data-topic="Digital products / workshop">Send me a message</a> and I'll share the details.</p>
+    <p class="after">Want a template or a workshop seat? <a class="textlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener">Book a quick call</a> and I'll share the details.</p>
   </div>
 </section>
 
@@ -600,7 +586,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
         <li>In exchange for a written testimonial and permission to publish a case study</li>
         <li>Available to the first 5 clients only</li>
       </ul>
-      <a class="pill" href="#contact" data-topic="Founding Client offer"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Ask about a Founding Client spot</span></a>
+      <a class="pill" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Ask about a Founding Client spot</span></a>
     </div>
     <!-- Testimonials go here once collected. Use real, approved quotes only. -->
     <figure class="founding-fig"><img src="images/founding.jpg" width="1200" height="1500" loading="lazy" alt="">
@@ -662,7 +648,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
     <div>
       <p class="label">Questions</p>
       <h2 id="h-faq" class="display">Questions <em>founders ask.</em></h2>
-      <p class="lede soft" style="margin-top:28px">Something else on your mind? <a class="textlink" href="#contact">Ask me directly.</a></p>
+      <p class="lede soft" style="margin-top:28px">Something else on your mind? <a class="textlink" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener">Ask me directly.</a></p>
     </div>
     <div class="faq">
       <details name="faq"><summary>How much time do you have for my business?</summary><p>I run this practice alongside a full-time operations role, so I keep my client list deliberately small. Every engagement has a written scope, agreed response times and a fixed check-in rhythm, so you always know when you'll hear from me. Most work is async, with calls booked at times that suit both of us.</p></details>
@@ -683,68 +669,29 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
     <h2 id="h-contact">Let's make your marketing run like <em>operations.</em></h2>
     <div class="contact-grid">
       <div>
-        <p class="lede soft">Book a free 30-minute Marketing Clarity Call, or ask about the Marketing Systems Audit. Choose a day and time that suit you, and I'll confirm by message.</p>
+        <p class="lede soft">Book a free 30-minute Marketing Clarity Call. Pick a time that suits you and you'll get a calendar invite straight away.</p>
+        <a class="pill book" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg><span class="lbl">Book a 30-min call</span></a>
         <ul class="ways">
-          <li><span class="cap">WhatsApp</span><a href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">+971 52 640 6710 ↗</a></li>
           <li><span class="cap">LinkedIn</span><a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">in/grishmagandhi ↗</a></li>
         </ul>
       </div>
-      <form id="book" novalidate aria-label="Book a call or send an enquiry">
-        <div class="row2">
-          <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
-          <label for="f-email">Your email (optional on WhatsApp)<input id="f-email" name="email" type="email" autocomplete="email"></label>
-        </div>
-        <div class="row2">
-          <label for="f-biz">Business<input id="f-biz" name="business" autocomplete="organization"></label>
-          <label for="f-int">I'm interested in
-            <select id="f-int" name="interest">
-              <option>Free 30-min Marketing Clarity Call</option>
-              <option>Marketing Systems Audit</option>
-              <option>KPI Dashboard &amp; Reporting Setup</option>
-              <option>AI Content Workflow Setup</option>
-              <option>Social Media Engine: Starter</option>
-              <option>Social Media Engine: Growth</option>
-              <option>Fractional Marketing Ops Partner</option>
-              <option>Community Building</option>
-              <option>Reddit Marketing</option>
-              <option>Founding Client offer</option>
-              <option>Digital products / workshop</option>
-              <option>Something else</option>
-            </select>
-          </label>
-        </div>
-        <div class="row2">
-          <label for="f-day">Preferred day for a call<input id="f-day" name="day" type="date"></label>
-          <label for="f-time">Preferred time (Dubai)
-            <select id="f-time" name="time">
-              <option value="">Any time</option>
-              <option>Morning, 9am to 12pm</option>
-              <option>Afternoon, 12pm to 5pm</option>
-              <option>Evening, 5pm to 8pm</option>
-            </select>
-          </label>
-        </div>
-        <label for="f-msg">What's going on with your marketing right now? (optional)<textarea id="f-msg" name="message"></textarea></label>
-        <div class="formfoot">
-          <button class="submit main" type="submit">Send on WhatsApp <svg class="dia" aria-hidden="true"><use href="#dia"/></svg></button>
-          <button class="submit" type="button" id="byEmail">Send by email</button>
-          <button class="reveal" type="button" id="reveal">Show email address</button>
-        </div>
-        <p id="status" role="status" aria-live="polite"></p>
-        <p class="formnote">WhatsApp or your email app opens with your message ready. Press send there and it reaches me. Nothing is stored on this site.</p>
-      </form>
+      <ol class="callsteps">
+        <li><span class="cap">01</span><div><h3>Pick a slot</h3><p>Times show in your own time zone. Choose whatever suits you.</p></div></li>
+        <li><span class="cap">02</span><div><h3>Tell me a little</h3><p>A line or two about your business and what's not working in your marketing.</p></div></li>
+        <li><span class="cap">03</span><div><h3>Get your top 3 gaps</h3><p>On the call we find your biggest gaps, and I tell you honestly what I'd fix first, whether or not you work with me.</p></div></li>
+      </ol>
     </div>
   </div>
   <p class="footmark" aria-hidden="true">Grishma Gandhi</p>
 </section>
 </main>
 
-<a class="wafloat" id="waFloat" href="https://wa.me/971526406710?text=Hi%20Grishma%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20talk%20about%20my%20marketing." rel="noopener" target="_blank">WhatsApp me</a>
+<a class="wafloat" id="waFloat" href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener"><svg class="dia" aria-hidden="true"><use href="#dia"/></svg>Book a call</a>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Grishma Gandhi · Dubai, UAE</span>
-    <span><a href="#contact">Enquire</a> · <a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">LinkedIn</a> · <a href="#top">Top ↑</a></span>
+    <span><a href="https://calendly.com/grishma-g26/30min" target="_blank" rel="noopener">Book a call</a> · <a href="https://www.linkedin.com/in/grishmagandhi/" rel="noopener" target="_blank">LinkedIn</a> · <a href="#top">Top ↑</a></span>
     <span class="credits" id="credits">Photos from <a href="https://unsplash.com/" rel="noopener" target="_blank">Unsplash</a>: Haris Khan, Jonathan Cosens, Diana Bondarenko, Mustafa Emad, Clay Banks, Jei Lee, Birgith Roosipuu, Kamilla Isalieva, Anastasiya Doicheva, Romina Mosquera.</span>
   </div>
 </footer>
@@ -767,58 +714,9 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   menu.addEventListener('click', e => { if (e.target.closest('a')) shut(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { shut(); btn.focus(); } });
 
-  // Email address is stored scrambled and only assembled on click, so scrapers reading the page can't harvest it.
-  const addr = () => String.fromCharCode(...[109, 111, 99, 46, 108, 105, 97, 109, 103, 64, 54, 50, 103, 46, 97, 109, 104, 115, 105, 114, 103].reverse());
-  const form = $('book'), status = $('status'), sel = $('f-int');
-  const show = text => { status.textContent = ''; const a = document.createElement('a'); a.href = 'mailto:' + addr(); a.textContent = addr(); status.append(text, a, '.'); };
-  const val = id => $(id).value.trim();
-  const now = new Date();
-  $('f-day').min = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
-  const need = (id, text) => { status.textContent = text; $(id).focus(); return false; };
-  const check = byEmail => {
-    if (!val('f-name')) return need('f-name', 'Please add your name.');
-    if (byEmail && !val('f-email')) return need('f-email', 'Please add your email so I can reply.');
-    if (val('f-email') && !$('f-email').checkValidity()) return need('f-email', 'Please check your email address.');
-    if (!$('f-day').checkValidity()) return need('f-day', 'Please choose today or a later date.');
-    return true;
-  };
-  const message = () => {
-    const day = val('f-day'), time = val('f-time');
-    const nice = day && new Date(day + 'T12:00').toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'});
-    return ['Hi Grishma, I found you through your website.', '',
-      `Name: ${val('f-name')}`,
-      val('f-biz') && `Business: ${val('f-biz')}`,
-      val('f-email') && `Email: ${val('f-email')}`,
-      `Interested in: ${sel.value}`,
-      (day || time) && `Preferred call time: ${[nice, time].filter(Boolean).join(', ')}${time ? ' (Dubai time)' : ''}`,
-      val('f-msg') && `\n${val('f-msg')}`
-    ].filter((x, i) => x || i === 1).join('\n');
-  };
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    if (!check(false)) return;
-    const url = 'https://wa.me/971526406710?text=' + encodeURIComponent(message());
-    window.open(url, '_blank', 'noopener');
-    status.textContent = 'WhatsApp should open with your message. Press send there. If it didn\u2019t open, ';
-    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'tap here'; status.append(a, '.');
-  });
-  $('byEmail').addEventListener('click', () => {
-    if (!check(true)) return;
-    const subject = `Website enquiry: ${sel.value}${val('f-biz') ? ' | ' + val('f-biz') : ''}`;
-    location.href = `mailto:${addr()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message())}`;
-    show('Your email app should open with the message ready. If it didn\u2019t, write to ');
-  });
-
-  // the floating WhatsApp button steps aside once the contact section is on screen
+  // the floating booking button steps aside once the contact section is on screen
   new IntersectionObserver(([x]) => $('waFloat').classList.toggle('away', x.isIntersecting)).observe($('contact'));
 
-  $('reveal').addEventListener('click', () => show('You can email me at '));
-
-  // links to the contact section pre-select the matching topic
-  document.querySelectorAll('a[href="#contact"]').forEach(a => a.addEventListener('click', () => {
-    const v = a.dataset.topic || 'Free 30-min Marketing Clarity Call';
-    if ([...sel.options].some(o => o.text === v)) sel.value = v;
-  }));
 }
 </script>
 </body>
